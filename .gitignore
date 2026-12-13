@@ -1,0 +1,14 @@
+/backend/private/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+.env
+.env.*
+backend/db.sqlite3
+frontend/node_modules/
+frontend/dist/
+.vscode/
+/.github/modernize/.runtime/
+/backend/config/local_settings.py
